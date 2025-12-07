@@ -5,13 +5,13 @@ public class Peer {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter your port: ");
+        System.out.print("Enter YOUR port: ");
         int myPort = Integer.parseInt(sc.nextLine());
 
-        System.out.print("Enter peer IP (ex: 127.0.0.1): ");
+        System.out.print("Enter target IP (ex: 127.0.0.1): ");
         String peerIP = sc.nextLine();
 
-        System.out.print("Enter peer port: ");
+        System.out.print("Enter target port: ");
         int peerPort = Integer.parseInt(sc.nextLine());
 
         new PeerServer(myPort).start();

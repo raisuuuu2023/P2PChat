@@ -13,20 +13,19 @@ public class PeerServer extends Thread {
     public void run() {
         try {
             ServerSocket server = new ServerSocket(port);
-            System.out.println("[+] Listening on port " + port);
+            System.out.println("[+] Server running on port " + port);
 
             while (true) {
                 Socket socket = server.accept();
                 BufferedReader in = new BufferedReader(
-                        new InputStreamReader(socket.getInputStream())
-                );
+                        new InputStreamReader(socket.getInputStream()));
 
                 String msg = in.readLine();
                 System.out.println("\n<< Peer: " + msg);
                 System.out.print("You: ");
             }
         } catch (Exception e) {
-            System.out.println("Server error: " + e.getMessage());
+            System.out.println("Server Error: " + e.getMessage());
         }
     }
 }
